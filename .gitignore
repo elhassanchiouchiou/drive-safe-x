@@ -1,0 +1,9 @@
+.venv/
+Vivado/
+__pycache__/
+*.csv
+*.task
+*.download
+*.mp4
+*.log
+*.jou
